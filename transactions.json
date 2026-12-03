@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "type": "income",
+    "amount": 2000.0,
+    "category": "Salary",
+    "description": "Monthly pay",
+    "date": "2026-11-01"
+  },
+  {
+    "id": 2,
+    "type": "expense",
+    "amount": 45.5,
+    "category": "Groceries",
+    "description": "Weekly shop",
+    "date": "2026-11-28"
+  },
+  {
+    "id": 3,
+    "type": "expense",
+    "amount": 89.0,
+    "category": "Transport",
+    "description": "Monthly bus pass",
+    "date": "2026-11-05"
+  },
+  {
+    "id": 4,
+    "type": "expense",
+    "amount": 500.0,
+    "category": "Food",
+    "description": "Restaurant and takeaway",
+    "date": "2026-11-15"
+  },
+  {
+    "id": 5,
+    "type": "expense",
+    "amount": 200.0,
+    "category": "Transport",
+    "description": "Fuel",
+    "date": "2026-11-20"
+  }
+]
